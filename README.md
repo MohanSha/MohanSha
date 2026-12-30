@@ -15,7 +15,7 @@
 <h3 align="center">Featured project</h3>
 
 <p align="center">
-  <a href="https://github.com/MohanSha/apple-reminders-backup-tool"><img src="assets/reminders-backup-card.png" width="640" align="top" alt="apple-reminders-backup-tool: back up and restore Apple Reminders as JSON, CSV and calendar files"></a><br><a href="https://reminders-backup.mohansha.workers.dev"><img src="assets/reminders-backup-visit-site.png" width="640" align="top" alt="Visit site"></a>
+  <a href="https://github.com/MohanSha/apple-reminders-backup-tool"><img src="assets/reminders-backup-card.png" width="640" align="top" alt="apple-reminders-backup-tool: back up and restore Apple Reminders as JSON, CSV and calendar files"></a><br><a href="https://mohansha.com/apps/reminders-backup"><img src="assets/reminders-backup-visit-site.png" width="640" align="top" alt="Visit site"></a>
 </p>
 
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=mohansha&" alt="mohansha's GitHub streak"></p>
