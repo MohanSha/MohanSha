@@ -12,7 +12,11 @@
   <a href="https://mohansha.com/hire-me">Hire me</a>
 </p>
 
-<h3 align="center">Featured project</h3>
+<h3 align="center">Featured projects</h3>
+
+<p align="center">
+  <a href="https://github.com/MohanSha/ai-act-gate-oss"><img src="assets/aigate-card.png" width="640" align="top" alt="AIGate (ai-act-gate-oss): EU AI Act evidence-as-code CLI and GitHub Action — zero code leaves CI"></a><br><a href="https://aigate.mohansha.com"><img src="assets/aigate-visit-site.png" width="640" align="top" alt="Visit site"></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/MohanSha/apple-reminders-backup-tool"><img src="assets/reminders-backup-card.png" width="640" align="top" alt="apple-reminders-backup-tool: back up and restore Apple Reminders as JSON, CSV and calendar files"></a><br><a href="https://mohansha.com/apps/reminders-backup"><img src="assets/reminders-backup-visit-site.png" width="640" align="top" alt="Visit site"></a>
